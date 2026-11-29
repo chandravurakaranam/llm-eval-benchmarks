@@ -1,6 +1,6 @@
 # 🧠 Automated LLM Evaluation & Inference Observability Harness
 
-*Automated eval run execution timestamp:* **2026-11-28 18:04:03 UTC**
+*Automated eval run execution timestamp:* **2026-11-29 18:37:36 UTC**
 
 An automated MLOps evaluation and benchmarking engine designed to measure open-weights Large Language Model (LLM) performance, tracking **Inference Latency (ms)**, **Generation Throughput (Tokens/sec)**, and **Eval Accuracy Indices** across major open models.
 
@@ -8,13 +8,13 @@ An automated MLOps evaluation and benchmarking engine designed to measure open-w
 
 | Model Architecture | Latency (ms) | Throughput (Tokens/s) | Quality Score Index | Success Rate |
 | :--- | :--- | :--- | :--- | :--- |
-| **Meta Llama 3.2 1B** | `797.16 ms` | `72.34 t/s` | `90.4%` | `100.0%` |
-| **Google Gemma 2 2B** | `623.05 ms` | `93.63 t/s` | `94.0%` | `100.0%` |
-| **Qwen 2.5 1.5B** | `688.44 ms` | `85.7 t/s` | `89.3%` | `100.0%` |
-| **Microsoft Phi 3.5 Mini** | `504.86 ms` | `104.32 t/s` | `92.0%` | `100.0%` |
+| **Meta Llama 3.2 1B** | `812.55 ms` | `86.15 t/s` | `92.7%` | `100.0%` |
+| **Google Gemma 2 2B** | `565.72 ms` | `61.28 t/s` | `93.6%` | `100.0%` |
+| **Qwen 2.5 1.5B** | `688.99 ms` | `88.05 t/s` | `92.3%` | `100.0%` |
+| **Microsoft Phi 3.5 Mini** | `671.4 ms` | `69.51 t/s` | `93.2%` | `100.0%` |
 
 ### 📊 Inference Performance Pareto Curve
-![LLM Performance Matrix](llm_performance_matrix.png?v=1795889044)
+![LLM Performance Matrix](llm_performance_matrix.png?v=1795977456)
 
 ---
 
